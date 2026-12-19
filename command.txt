@@ -1,0 +1,1 @@
+clang++ -std=c++17 -o mg2 mainmg2.cpp molecule.cpp enzyme.cpp ea.cpp eb.cpp functions.cpp && ./mg2
